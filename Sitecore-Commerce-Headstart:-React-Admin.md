@@ -1,15 +1,16 @@
-Welcome to Sitecore Commerce Seller App. This is a basic implementation of the Sitecore Commerce using the OrderCloud Javascript SDK. 
-You can use it as a starting point to discover, understand, and learn more about the Sitecore Commerce OrderCloud capabilities. 
+Welcome to the wiki documentation of Sitecore Commerce Headstart: React Admin. This is an Open Source implementation of the Sitecore Commerce using the OrderCloud Javascript SDK. You can use it as a starting point to discover how Sitecore Commerce administrative projects are built and teach you about the various Sitecore services that are involved and how they work together.
 
-This app showcase different marketplace scenarios and commerce strategies: B2B, B2C, B2B2C.
+> **Important Note:** This application is **not production-ready**.
+>
+> It is meant as a demonstration and learning tool for enabling sales and speeding up the solution development process.
+
+This app is capable of showcasing different marketplace scenarios and commerce strategies: B2B, B2C, B2B2C. It is actively being worked on and maintained by internal developers at Sitecore and the larger Sitecore community. You can expect some major changes in the near future regarding design system choice, feature additions / modifications, and further integrations with additional Sitecore services.
 
 ## What is Sitecore Commerce OrderCloud?
-----
 [OrderCloud](https://ordercloud.io/discover/platform-overview) is a B2B, B2C, B2X commerce and marketplace development platform, 
 OrderCloud delivers cloud-based, API-first, headless eCommerce architecture. Limitless customizations and endless freedom for growth to support your complete commerce strategy.
 
 ## What is Sitecore Commerce Seller App?
-----
 A **simple**, **powerful** and **flexible** Commerce Seller Application built on top of Sitecore [OrderCloud API](https://ordercloud.io/api-reference) and the [Javascript SDK](https://www.npmjs.com/package/ordercloud-javascript-sdk) built with:
 * React
 * Next.JS
@@ -19,7 +20,6 @@ A **simple**, **powerful** and **flexible** Commerce Seller Application built on
 * SEO optimization configured with `next-seo` and `next-sitemap`. you'll need to reconfigure or tinker with it to get it right according to your needs, but it's there if you need it.
 
 ## What you can do with this app?
----- 
 * Create, read, update delete product catalogs and categories
 * Create, read, update delete products with Extended propreties
 * Create, read, update delete promotions
@@ -36,7 +36,6 @@ Using the Deploy Button below, you'll deploy on Vercel the Next.js project as we
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSitecoreNA%2Fsitecore-commerce%2Ftree%2Fmain)
 
 ## Working locally
-----
 1. Pull the latest version from this github repository
 2. Copy the `.env.local.example` file in the root directory to `.env.local` (ignored by default during your next Git commit):
 
