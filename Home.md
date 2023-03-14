@@ -37,7 +37,8 @@ Using the Deploy Button below, you'll deploy on Vercel the Next.js project as we
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSitecoreNA%2Fsitecore-commerce%2Ftree%2Fmain)
 
 ## Working locally
-1. Pull the latest version from this github repository
+1. Using this repository as a template, create a new repository.
+2. Clone your new repository locally
 2. Copy the `.env.local.example` file in the root directory to `.env.local` (ignored by default during your next Git commit):
 
 ```bash
