@@ -1,3 +1,5 @@
+This is a living document of all features, more detailed documentation of each feature is coming soon!
+
 - Authentication and Authorization
 - Order Cloud Demo Dataset (Products, Promotions, Orders, Customers, ...)
 	- Commerce Data importer
