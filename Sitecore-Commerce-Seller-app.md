@@ -1,4 +1,3 @@
-# Sitecore Commerce Seller app
 Welcome to Sitecore Commerce Seller App. This is a basic implementation of the Sitecore Commerce using the OrderCloud Javascript SDK. 
 You can use it as a starting point to discover, understand, and learn more about the Sitecore Commerce OrderCloud capabilities. 
 
