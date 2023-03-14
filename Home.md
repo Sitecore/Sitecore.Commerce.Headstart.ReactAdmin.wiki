@@ -1,3 +1,4 @@
+## Introduction
 Welcome to the wiki documentation of Sitecore Commerce Headstart: React Admin. This is an Open Source implementation of the Sitecore Commerce using the OrderCloud Javascript SDK. You can use it as a starting point to discover how Sitecore Commerce administrative projects are built and teach you about the various Sitecore services that are involved and how they work together.
 
 > **Important Note:** This application is **not production-ready**.
